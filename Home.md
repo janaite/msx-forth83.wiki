@@ -1,6 +1,6 @@
 # Welcome to the msx-forth83 wiki!
 
-To try the latest release on WebMSX emulator [click here](https://webmsx.org/?DISKA=https://github.com/janaite/msx-forth83/releases/download/v0.0.2-alpha/msx-forth83-v0.0.2-alpha.dsk)
+To try the latest release on WebMSX emulator [click here](https://webmsx.org/?DISKA=https://github.com/janaite/msx-forth83/releases/download/latest/msx-forth83-latest.dsk)
 
 In this release there are two versions of Forth83 system:
 - F83.COM : it's the original file from f83 for CP/M distribution
