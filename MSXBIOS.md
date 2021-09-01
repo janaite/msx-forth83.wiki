@@ -48,6 +48,16 @@
 
 ---
 
+- `ATRBYT! ( c --)` : write byte into variable ATRBYT (0xF3F2)
+- `ATRBYT@ ( -- c)` : read byte from variable ATRBYT (0xF3F2)
+- `GXPOS! ( u --)` : write word into variable GXPOS (0xFCB3)
+- `GXPOS@ ( -- u)` : read word from variable GXPOS (0xFCB3)
+- `GYPOS! ( u --)` : write word into variable GYPOS (0xFCB5)
+- `GYPOS@ ( -- u)` : read word from variable GYPOS (0xFCB5)
+- `SETC ( -- )` : set attribute of current pixel (color code is from variable ATRBYT)
+- `MAPXYC ( x y --)` : convert a graphics coordinate pair into the current pixel physical address
+---
+
 ## Constants
 - `#CSRY`
 - `#CSRX`
