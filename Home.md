@@ -1,6 +1,6 @@
 # Welcome to the msx-forth83 wiki!
 
-[To try the latest release on WebMSX emulator](https://webmsx.org/?HARDDISK_URL=https://github.com/janaite/msx-forth83/releases/download/latest/msx-forth83-latest.dsk)
+[To try the latest release on WebMSX emulator](https://webmsx.org/?HARDDISK_URL=https://github.com/janaite/msx-forth83/releases/download/latest/msx-forth83-latest.dsk.zip)
 [OLD LINK NOT WORKING anymore](https://webmsx.org/?DISKA=https://github.com/janaite/msx-forth83/releases/download/latest/msx-forth83-latest.dsk)
 
 In this release there are two versions of Forth83 system:
